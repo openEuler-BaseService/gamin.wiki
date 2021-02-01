@@ -1,7 +1,7 @@
 Welcome to the gamin wiki!
 
-鉴于上游社区已更新或无人力维护，我们准备以openEuler的名义来维护这款软件，解决issue，开发需求。欢迎感兴趣的朋友贡献补丁和issue。
-Since the upstream community has been updated or no maintenance personnel are available, we plan to maintain the software in the name of openEuler, resolve issues, and develop requirements.
+鉴于上游社区已无更新或无人力维护，我们准备以openEuler的名义来维护这款软件，解决issue，开发需求。欢迎感兴趣的朋友贡献补丁和issue。
+Since the upstream community has no updates or no maintenance personnel are available, we plan to maintain the software in the name of openEuler, resolve issues, and develop requirements.
 All members are welcome to contribute patches and issues.
 
 当社区积累足够多的改动时，我们将适时release新的版本，每两个版本之前的时间间隔不小于1年。
